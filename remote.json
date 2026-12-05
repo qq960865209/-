@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-05",
-  "downloader": true,
+  "downloader": false,
   "platforms": {},
   "notice": "",
   "noticeLevel": "info",
