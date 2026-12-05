@@ -1,9 +1,9 @@
 {
-  "version": 6,
+  "version": 7,
   "updated": "2026-12-05",
-  "downloader": true,
+  "downloader": false,
   "platforms": {},
-  "notice": "下载功能维护中，明早 9 点恢复",
+  "notice": "下载功能维护中，敬请期待",
   "noticeLevel": "info",
   "latestVersion": "1.4.3",
   "minVersion": "",
