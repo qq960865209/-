@@ -1,11 +1,11 @@
 {
-  "version": 5,
+  "version": 6,
   "updated": "2026-12-05",
   "downloader": true,
   "platforms": {},
   "notice": "下载功能维护中，明早 9 点恢复",
   "noticeLevel": "info",
-  "latestVersion": "1.4.0",
+  "latestVersion": "1.4.1",
   "minVersion": "",
   "updateUrl": "https://yaogemd.lanzouu.com/itsml4imbkta",
   "updateSha256": "",
